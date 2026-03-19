@@ -1,3 +1,5 @@
+#Exercício 8
+
 numero = int(input("Digite um número: "))
 fatorial = 1
 
