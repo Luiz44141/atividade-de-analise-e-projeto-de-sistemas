@@ -1,3 +1,5 @@
+#Exercício 7
+
 contador = 0
 
 for i in range(10):
