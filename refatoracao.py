@@ -1,3 +1,9 @@
+#Verificar se o usuário está ativo
+#Aplicar diferentes cálculos com base na categoria do usuário
+#Considerar valores e pontos acumulados
+#Aplicar ajustes finais dependendo do resultado
+
+
 def calcular_valor(ativo, valor, taxa, categoria, pontos):
     if not ativo:
         return 0
