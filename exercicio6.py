@@ -1,3 +1,5 @@
+#Exercício 6
+
 soma = 0
 
 while True:
