@@ -1,3 +1,5 @@
+#Exercício 3
+
 def calculadora(a, b, operacao):
     if operacao == '+':
         return a + b
